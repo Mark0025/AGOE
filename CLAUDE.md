@@ -218,3 +218,5 @@ When implementing features:
 - Explain Unity-specific concepts when they appear
 - Reference the planning document for architectural decisions
 - Keep MonoBehaviours thin - push logic into testable C# classes
+
+@AGENTS.md
